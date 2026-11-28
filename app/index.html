@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF6EE">
+  <meta name="description" content="Japan in Numbers: an independent statistical atlas of Japan's population, society, economy and prefectures, using official figures.">
+  <title>Japan in Numbers — A Statistical Atlas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="charts.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <div class="shell head-main">
+      <a class="brand" href="#top" aria-label="Japan in Numbers, home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="40" height="40" focusable="false">
+            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor"/>
+            <circle cx="20" cy="20" r="7" fill="currentColor"/>
+            <path d="M5 30h30M9 34h22" fill="none" stroke="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-type">
+          <span class="wordmark">JAPAN IN NUMBERS</span>
+          <span class="brand-sub"><span lang="ja">日本の統計</span><span class="brand-divider" aria-hidden="true">/</span>A statistical atlas</span>
+        </span>
+      </a>
+      <p class="edition-stamp"><span class="stamp-dot" aria-hidden="true"></span>Latest data: <strong>2024 / Reiwa 6</strong></p>
+    </div>
+    <nav class="shell site-nav" aria-label="Main navigation">
+      <a href="#overview">Overview</a>
+      <a href="#population">Population</a>
+      <a href="#society">Society</a>
+      <a href="#economy">Economy</a>
+      <a href="#regions">Regions</a>
+      <a href="#sources">Sources</a>
+      <span class="nav-note" aria-hidden="true">An island nation, in figures.</span>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="shell hero-inner">
+        <div class="hero-meta">
+          <p class="kicker">National statistics atlas — Japan</p>
+          <span class="folio">Edition 01 <span aria-hidden="true">/</span> <span lang="ja">令和六年</span></span>
+        </div>
+        <h1 id="hero-title">A country of <em>124.6 million,</em> getting older with grace.</h1>
+        <p class="standfirst">A portrait of Japan through the numbers that shape everyday life. Explore a century of population change, extraordinary longevity, and the economy and places behind the world's oldest society.</p>
+        <div class="hero-footnote">
+          <span class="short-rule" aria-hidden="true"></span>
+          <p>Official figures. A longer perspective.</p>
+          <a class="text-link" href="#overview">Explore the atlas <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="stat-grid" aria-label="Japan's headline figures">
+          <article class="headline-stat">
+            <h2>Population</h2>
+            <p class="stat-value">124.6<span class="stat-unit">M</span></p>
+            <p class="stat-year">2024 est.</p>
+            <p class="stat-note">Below the 2010 peak of 128.1 million.</p>
+          </article>
+          <article class="headline-stat">
+            <h2>Aged 65+</h2>
+            <p class="stat-value">29.3<span class="stat-unit">%</span></p>
+            <p class="stat-year">2024 · world's highest</p>
+            <p class="stat-note">Almost three in ten residents are 65 or older.</p>
+          </article>
+          <article class="headline-stat">
+            <h2>Life expectancy</h2>
+            <p class="stat-value">84.0<span class="stat-unit unit-word">years</span></p>
+            <p class="stat-year">2023 · at birth</p>
+            <p class="stat-note">Among the longest lives in the world.</p>
+          </article>
+          <article class="headline-stat">
+            <h2>Gross domestic product</h2>
+            <p class="stat-value"><span class="stat-prefix">$</span>4.03<span class="stat-unit unit-word">trillion</span></p>
+            <p class="stat-year">2024 · current US dollars</p>
+            <p class="stat-note">A large economy with services at its heart.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="shell atlas-body">
+      <section class="atlas-section overview-section" id="overview" aria-labelledby="overview-title">
+        <header class="section-head">
+          <p class="section-label">00 — Overview</p>
+          <h2 id="overview-title">The country at a glance</h2>
+          <p class="section-deck">An archipelago of forests and cities, at a demographic turning point.</p>
+        </header>
+        <div class="overview-grid">
+          <div class="fact-panel">
+            <table class="fact-table">
+              <caption>The essentials</caption>
+              <tbody>
+                <tr>
+                  <th scope="row">Land area</th>
+                  <td>377,975 <span class="table-unit">km²</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Forest cover</th>
+                  <td>≈67<span class="table-unit">%</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Prefectures</th>
+                  <td>47</td>
+                </tr>
+                <tr>
+                  <th scope="row">Municipalities</th>
+                  <td>1,718</td>
+                </tr>
+                <tr>
+                  <th scope="row">Capital</th>
+                  <td>Tokyo <small>14.0M in the prefecture</small></td>
+                </tr>
+                <tr>
+                  <th scope="row">Population density</th>
+                  <td>338<span class="table-unit">/km²</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Households</th>
+                  <td>55.8M <small>avg 2.21 people</small></td>
+                </tr>
+                <tr>
+                  <th scope="row">Currency</th>
+                  <td>yen <span class="table-unit">(JPY)</span></td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="source-line">Reference years vary by series; population and household measures are rounded. <a href="#source-statistics">Statistics Bureau / MIC</a>.</p>
+          </div>
+          <div class="editorial-copy">
+            <p class="eyebrow">The demographic moment</p>
+            <p class="lead-copy">Japan's population reached <strong>128.1 million in 2010</strong>. The decades since have brought a quieter transformation: fewer residents, longer lives, and a growing share of older people.</p>
+            <p>Births have remained below deaths since <strong>2007</strong>. This natural decline means that each year more people die than are born; migration can offset part of the gap, but has not reversed the broader population trend.</p>
+            <p>These changes reach beyond the national total. They reshape the size of households, the working-age population, and the balance between major metropolitan areas and smaller communities. The atlas follows those connections, one measure at a time.</p>
+            <aside class="margin-note"><span class="note-label">A note on time</span>Each figure carries its own reference year. A census count, an annual estimate and an economic forecast describe different moments.</aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="atlas-section" id="population" aria-labelledby="population-title">
+        <header class="section-head">
+          <p class="section-label">01 — Population</p>
+          <h2 id="population-title">A century of change</h2>
+          <p class="section-deck">From rapid growth to gradual decline, with a profound shift in age.</p>
+        </header>
+        <div class="chart-grid">
+          <article class="chart-card chart-card-wide" aria-labelledby="population-chart-title">
+            <header class="card-head">
+              <p class="figure-number">Figure 01</p>
+              <h3 id="population-chart-title">The rise, the peak, the turn</h3>
+              <p class="chart-description">What this shows: Japan's total population from 1920 to 2024, and the turning point in 2010.</p>
+            </header>
+            <div class="chart-facts" aria-label="Population milestones">
+              <p><span>1920 census</span><strong>56.0<small>M</small></strong></p>
+              <p class="accent-fact"><span>2010 peak</span><strong>128.1<small>M</small></strong></p>
+              <p><span>2024 est.</span><strong>124.6<small>M</small></strong></p>
+            </div>
+            <div class="svg-wrap" id="chart-population"></div>
+            <p class="chart-caption">Total population, millions — census and official estimates</p>
+            <p class="source-line">Source: <a href="#source-statistics">Statistics Bureau of Japan, Population Census and Population Estimates</a>. Historical coverage follows the official series.</p>
+          </article>
+
+          <article class="chart-card" aria-labelledby="births-chart-title">
+            <header class="card-head">
+              <p class="figure-number">Figure 02</p>
+              <h3 id="births-chart-title">Fewer births, more goodbyes</h3>
+              <p class="chart-description">What this shows: annual births and deaths from 1970 to 2024.</p>
+            </header>
+            <ul class="chart-legend" aria-label="Chart series">
+              <li><span class="legend-swatch vermillion" aria-hidden="true"></span>Births</li>
+              <li><span class="legend-swatch indigo" aria-hidden="true"></span>Deaths</li>
+            </ul>
+            <div class="svg-wrap" id="chart-births-deaths"></div>
+            <dl class="paired-stats">
+              <div><dt>Births · 2024</dt><dd class="text-vermillion">721,000</dd></div>
+              <div><dt>Deaths · 2024</dt><dd>1.62M</dd></div>
+            </dl>
+            <p class="takeaway">In 2024, deaths outnumbered births by roughly <strong>899,000</strong>. Births have stayed below deaths since 2007.</p>
+            <p class="source-line">Source: <a href="#source-vital">MHLW, Vital Statistics</a>. Rounded 2024 totals; population coverage and release status can vary across vital-statistics series.</p>
+          </article>
+
+          <article class="chart-card" aria-labelledby="age-chart-title">
+            <header class="card-head">
+              <p class="figure-number">Figure 03</p>
+              <h3 id="age-chart-title">The changing balance of ages</h3>
+              <p class="chart-description">What this shows: the shares aged 0–14, 15–64 and 65+, by decade and in 2024.</p>
+            </header>
+            <div class="era-controls" role="group" aria-label="Highlight a year in the age chart">
+              <button class="chip" type="button" data-era="1970" aria-pressed="false" aria-controls="chart-age">1970</button>
+              <button class="chip" type="button" data-era="1990" aria-pressed="false" aria-controls="chart-age">1990</button>
+              <button class="chip" type="button" data-era="2020" aria-pressed="false" aria-controls="chart-age">2020</button>
+              <button class="chip" type="button" data-era="2024" aria-pressed="true" aria-controls="chart-age">2024</button>
+            </div>
+            <ul class="chart-legend" aria-label="Age groups">
+              <li><span class="legend-swatch gold" aria-hidden="true"></span>0–14</li>
+              <li><span class="legend-swatch indigo" aria-hidden="true"></span>15–64</li>
+              <li><span class="legend-swatch vermillion" aria-hidden="true"></span>65+</li>
+            </ul>
+            <div class="svg-wrap" id="chart-age"></div>
+            <p class="takeaway"><strong>7.1% → 29.3%</strong><br>The share aged 65+ rose from about one in fourteen in 1970 to almost three in ten in 2024.</p>
+            <p class="source-line">Source: <a href="#source-statistics">Statistics Bureau of Japan, Population Census and Population Estimates</a>. Shares are rounded.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="atlas-section" id="society" aria-labelledby="society-title">
+        <header class="section-head">
+          <p class="section-label">02 — Society &amp; health</p>
+          <h2 id="society-title">Longer lives, smaller households</h2>
+          <p class="section-deck">The measures behind how people live, learn and grow older.</p>
+        </header>
+        <article class="chart-card" aria-labelledby="life-chart-title">
+          <header class="card-head card-head-split">
+            <div>
+              <p class="figure-number">Figure 04</p>
+              <h3 id="life-chart-title">The gift of more years</h3>
+              <p class="chart-description">What this shows: life expectancy at birth from 1960 to 2023, with women and men shown separately.</p>
+            </div>
+            <p class="card-head-stat">84.0<span>years · 2023 overall</span></p>
+          </header>
+          <ul class="chart-legend" aria-label="Life expectancy series">
+            <li><span class="legend-swatch vermillion" aria-hidden="true"></span>Women · 87.14 years (2023)</li>
+            <li><span class="legend-swatch indigo" aria-hidden="true"></span>Men · 81.09 years (2023)</li>
+          </ul>
+          <div class="svg-wrap" id="chart-life"></div>
+          <p class="chart-caption">Life expectancy at birth, years. This is a period measure based on mortality rates in the reference year.</p>
+          <p class="source-line">Source: <a href="#source-vital">MHLW, Abridged Life Tables</a>; <a href="#source-worldbank">World Bank</a> for the historical series and rounded overall figure.</p>
+        </article>
+
+        <div class="society-stats" aria-label="Social indicators">
+          <article class="small-stat">
+            <h3>Fertility rate</h3>
+            <p class="small-stat-value">1.20</p>
+            <p>Children per woman · 2023</p>
+          </article>
+          <article class="small-stat">
+            <h3>Median age</h3>
+            <p class="small-stat-value">≈49.5</p>
+            <p>Years · 2023 est.</p>
+          </article>
+          <article class="small-stat">
+            <h3>Single-person households</h3>
+            <p class="small-stat-value">38.1<span>%</span></p>
+            <p>Of private households · 2020</p>
+          </article>
+          <article class="small-stat">
+            <h3>University enrolment</h3>
+            <p class="small-stat-value">≈59<span>%</span></p>
+            <p>Advancement rate · 2023</p>
+          </article>
+          <article class="small-stat">
+            <h3>Unemployment</h3>
+            <p class="small-stat-value">2.5<span>%</span></p>
+            <p>Annual average · 2024</p>
+          </article>
+        </div>
+        <aside class="reading-block" aria-labelledby="reading-title">
+          <h3 id="reading-title">Reading the numbers</h3>
+          <div>
+            <p>Japan's longevity is a remarkable achievement. Life expectancy describes the years a newborn would live if current mortality rates persisted; it is a population measure, rather than a prediction for any one person.</p>
+            <p>Longer lives and low fertility together raise the share of older residents. Meanwhile, smaller households and more people living alone change the demand for housing, care and local services. A shrinking population can still contain a growing need for support.</p>
+          </div>
+        </aside>
+        <p class="section-source">Social indicators: MHLW; Statistics Bureau, 2020 Population Census and Labour Force Survey; education ministry, 2023 School Basic Survey. Median age is an approximate demographic estimate. <a href="#sources">See Sources &amp; method</a>.</p>
+      </section>
+
+      <section class="atlas-section" id="economy" aria-labelledby="economy-title">
+        <header class="section-head">
+          <p class="section-label">03 — Economy</p>
+          <h2 id="economy-title">An economy of many parts</h2>
+          <p class="section-deck">Services dominate output; manufacturing connects Japan to the world.</p>
+        </header>
+        <div class="economy-grid">
+          <article class="chart-card" aria-labelledby="sectors-chart-title">
+            <header class="card-head">
+              <p class="figure-number">Figure 05</p>
+              <h3 id="sectors-chart-title">Where value is created</h3>
+              <p class="chart-description">What this shows: the broad composition of output across three economic sectors.</p>
+            </header>
+            <div class="svg-wrap" id="chart-sectors"></div>
+            <table class="sector-table">
+              <caption class="sr-only">GDP by sector, rounded shares</caption>
+              <tbody>
+                <tr><th scope="row"><span class="legend-swatch indigo" aria-hidden="true"></span>Services</th><td>70%</td></tr>
+                <tr><th scope="row"><span class="legend-swatch vermillion" aria-hidden="true"></span>Industry</th><td>29%</td></tr>
+                <tr><th scope="row"><span class="legend-swatch gold" aria-hidden="true"></span>Agriculture</th><td>1%</td></tr>
+              </tbody>
+            </table>
+            <p class="source-line">Source: <a href="#source-accounts">Cabinet Office national accounts</a>; <a href="#source-worldbank">World Bank</a>. Recent sector composition, rounded and normalised to 100%; industry includes construction.</p>
+          </article>
+          <div class="economy-facts">
+            <table class="fact-table economic-table">
+              <caption>Economic indicators</caption>
+              <tbody>
+                <tr>
+                  <th scope="row">GDP per capita<small>2024 · current US dollars</small></th>
+                  <td>≈$32,500</td>
+                </tr>
+                <tr>
+                  <th scope="row">Public debt<small>Gross general government debt · IMF</small></th>
+                  <td>≈236%<small>of GDP</small></td>
+                </tr>
+                <tr>
+                  <th scope="row">Inflation<small>2024 · annual CPI change</small></th>
+                  <td>2.7%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Exports<small>2023 · merchandise, US dollars</small></th>
+                  <td>≈$700B</td>
+                </tr>
+                <tr>
+                  <th scope="row">Minimum wage<small>2024 · national weighted average</small></th>
+                  <td>¥1,055<small>per hour</small></td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="exports-note">
+              <h3>Top exports</h3>
+              <ul class="export-list"><li>Machinery</li><li>Vehicles</li><li>Electronics</li></ul>
+              <p>Goods trade is one window onto Japan's manufacturing economy; domestic services account for a much larger share of total output.</p>
+            </div>
+            <p class="source-line">Sources: <a href="#source-imf">IMF World Economic Outlook</a>; <a href="#source-statistics">Statistics Bureau, CPI</a>; Ministry of Finance trade statistics; <a href="#source-vital">MHLW minimum-wage statistics</a>. Dollar values are rounded.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="atlas-section" id="regions" aria-labelledby="regions-title">
+        <header class="section-head">
+          <p class="section-label">04 — Regions &amp; prefectures</p>
+          <h2 id="regions-title">One nation, many centres</h2>
+          <p class="section-deck">The ten most populous prefectures, counted in the 2020 census.</p>
+        </header>
+        <aside class="regional-callout">
+          <p class="callout-number">≈29<span>%</span></p>
+          <div><h3>The pull of Greater Tokyo</h3><p>Tokyo, Kanagawa, Saitama and Chiba together hold approximately 29% of Japan's population. Here, Greater Tokyo means these four prefectures.</p></div>
+        </aside>
+        <div class="regions-grid">
+          <div class="prefecture-panel">
+            <div class="table-scroll" role="region" aria-label="Prefecture population table" tabindex="0">
+              <table id="pref-table" class="pref-table">
+                <caption>Ten most populous prefectures <span>Population in thousands · 2020 census</span></caption>
+                <thead>
+                  <tr>
+                    <th scope="col" data-sort="name" aria-sort="none"><button type="button" data-sort="name">Prefecture <span class="sort-icon" aria-hidden="true">↕</span></button></th>
+                    <th scope="col" data-sort="population" aria-sort="descending"><button type="button" data-sort="population">Population <span class="sort-icon" aria-hidden="true">↓</span></button></th>
+                    <th scope="col" data-sort="share" aria-sort="none"><button type="button" data-sort="share">Share <span class="sort-icon" aria-hidden="true">↕</span></button></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-name="Tokyo" data-population="14048" data-share="11.14">
+                    <th scope="row">Tokyo</th>
+                    <td>14,048</td>
+                    <td>11.14%</td>
+                  </tr>
+                  <tr data-name="Kanagawa" data-population="9237" data-share="7.32">
+                    <th scope="row">Kanagawa</th>
+                    <td>9,237</td>
+                    <td>7.32%</td>
+                  </tr>
+                  <tr data-name="Osaka" data-population="8838" data-share="7.01">
+                    <th scope="row">Osaka</th>
+                    <td>8,838</td>
+                    <td>7.01%</td>
+                  </tr>
+                  <tr data-name="Aichi" data-population="7542" data-share="5.98">
+                    <th scope="row">Aichi</th>
+                    <td>7,542</td>
+                    <td>5.98%</td>
+                  </tr>
+                  <tr data-name="Saitama" data-population="7345" data-share="5.82">
+                    <th scope="row">Saitama</th>
+                    <td>7,345</td>
+                    <td>5.82%</td>
+                  </tr>
+                  <tr data-name="Chiba" data-population="6284" data-share="4.98">
+                    <th scope="row">Chiba</th>
+                    <td>6,284</td>
+                    <td>4.98%</td>
+                  </tr>
+                  <tr data-name="Hyogo" data-population="5465" data-share="4.33">
+                    <th scope="row">Hyogo</th>
+                    <td>5,465</td>
+                    <td>4.33%</td>
+                  </tr>
+                  <tr data-name="Hokkaido" data-population="5225" data-share="4.14">
+                    <th scope="row">Hokkaido</th>
+                    <td>5,225</td>
+                    <td>4.14%</td>
+                  </tr>
+                  <tr data-name="Fukuoka" data-population="5135" data-share="4.07">
+                    <th scope="row">Fukuoka</th>
+                    <td>5,135</td>
+                    <td>4.07%</td>
+                  </tr>
+                  <tr data-name="Shizuoka" data-population="3633" data-share="2.88">
+                    <th scope="row">Shizuoka</th>
+                    <td>3,633</td>
+                    <td>2.88%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="source-line">Source: <a href="#source-statistics">Statistics Bureau, 2020 Population Census</a>. Shares use the national census total of 126.146 million; displayed populations are rounded to thousands.</p>
+          </div>
+          <article class="chart-card" aria-labelledby="pref-chart-title">
+            <header class="card-head">
+              <p class="figure-number">Figure 06</p>
+              <h3 id="pref-chart-title">The largest prefectures</h3>
+              <p class="chart-description">What this shows: the same ten prefectures compared by population, in thousands.</p>
+            </header>
+            <div class="svg-wrap" id="chart-pref"></div>
+            <p class="takeaway"><strong>14.048 million</strong><br>Tokyo's prefecture population in 2020, followed by Kanagawa at 9.237 million and Osaka at 8.838 million.</p>
+            <p class="chart-caption">Prefecture boundaries are administrative; Tokyo prefecture and the wider metropolitan area are different geographies.</p>
+            <p class="source-line">Source: <a href="#source-statistics">Statistics Bureau, 2020 Population Census</a>. Values correspond to the adjacent table.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="atlas-section sources-section" id="sources" aria-labelledby="sources-title">
+        <header class="section-head">
+          <p class="section-label">05 — Sources &amp; method</p>
+          <h2 id="sources-title">A note on the numbers</h2>
+          <p class="section-deck">A useful statistic begins with a source, a date and a clear definition.</p>
+        </header>
+        <div class="sources-grid">
+          <div class="method-copy">
+            <p>This atlas presents the latest official values available in late 2026 for the reference years shown. The headline edition centres on 2024, with earlier census and annual data where indicated. Figures are rounded for readability; estimates are marked <strong>“est.”</strong> and approximations carry <strong>≈</strong>.</p>
+            <p>Reference years and population coverage differ across series. Census counts, population estimates and vital statistics should be compared with those definitions in mind. Historical population geography also changes over time.</p>
+            <p>GDP figures in US dollars depend on exchange rates. Debt is a gross measure; sector shares are rounded to whole percentages. The prefecture table uses a common 2020 national denominator, so its shares describe that census year.</p>
+            <p class="offline-note">Made to be read offline. All figures, typography and decorative artwork are included locally; this atlas uses no external assets or data requests.</p>
+          </div>
+          <ol class="source-list">
+            <li id="source-statistics"><h3>Statistics Bureau, Ministry of Internal Affairs and Communications</h3><p>Population Census, Population Estimates, Statistical Handbook of Japan, Labour Force Survey and Consumer Price Index: population, geography, households, employment and prices.</p></li>
+            <li id="source-vital"><h3>Ministry of Health, Labour and Welfare</h3><p>Vital Statistics and Abridged Life Tables: births, deaths, fertility and life expectancy. Regional Minimum Wage statistics provide the national weighted hourly average.</p></li>
+            <li id="source-accounts"><h3>Cabinet Office</h3><p>Annual Report on National Accounts: economic output and the composition of the Japanese economy.</p></li>
+            <li id="source-imf"><h3>IMF World Economic Outlook</h3><p>Nominal GDP, GDP per capita and gross general government debt; values are rounded and may be revised between editions.</p></li>
+            <li id="source-worldbank"><h3>World Bank</h3><p>World Development Indicators: historical life expectancy and internationally comparable economic and sector series.</p></li>
+            <li><h3>Additional official series</h3><p>Ministry of Education, Culture, Sports, Science and Technology, School Basic Survey, for university advancement; Ministry of Finance, Trade Statistics of Japan, for merchandise exports.</p></li>
+          </ol>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><p class="footer-brand">Japan in Numbers <span lang="ja">日本の統計</span></p><p>Japan in Numbers — an independent statistical atlas. Figures from official sources; see <a href="#sources">Sources</a>.</p><p class="footer-technical">Built as a single static site: no tracking, no network requests.</p></div>
+      <a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
